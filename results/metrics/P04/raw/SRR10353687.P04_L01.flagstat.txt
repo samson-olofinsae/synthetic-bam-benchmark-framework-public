@@ -1,0 +1,16 @@
+99035507 + 97634 in total (QC-passed reads + QC-failed reads)
+99035507 + 97634 primary
+0 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+97536302 + 97634 mapped (98.49% : 100.00%)
+97536302 + 97634 primary mapped (98.49% : 100.00%)
+98990813 + 97604 paired in sequencing
+49509584 + 48780 read1
+49481229 + 48824 read2
+94986027 + 95093 properly paired (95.95% : 97.43%)
+97112726 + 97212 with itself and mate mapped
+383421 + 392 singletons (0.39% : 0.40%)
+269178 + 252 with mate mapped to a different chr
+240459 + 194 with mate mapped to a different chr (mapQ>=5)

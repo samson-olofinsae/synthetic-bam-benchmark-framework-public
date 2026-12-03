@@ -1,0 +1,16 @@
+90588471 + 906277 in total (QC-passed reads + QC-failed reads)
+90588471 + 906277 primary
+0 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+89721469 + 906277 mapped (99.04% : 100.00%)
+89721469 + 906277 primary mapped (99.04% : 100.00%)
+90490122 + 905298 paired in sequencing
+45229648 + 453126 read1
+45260474 + 452172 read2
+88987587 + 899215 properly paired (98.34% : 99.33%)
+89391239 + 902815 with itself and mate mapped
+238444 + 2483 singletons (0.26% : 0.27%)
+225641 + 1793 with mate mapped to a different chr
+212261 + 1690 with mate mapped to a different chr (mapQ>=5)

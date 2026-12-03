@@ -1,0 +1,8 @@
+perturbation	production_conditions	matched_summary_comparisons	matched_reference_tuples	separate_synthetic_checks	separate_observational_endpoints	evidence_scope
+P01	12	168	0	0	12	accepted_production
+P02	12	180	0	0	0	accepted_production
+P03	12	180	0	0	0	accepted_production
+P04	12	264	0	0	0	accepted_production
+P05	12	300	0	0	0	accepted_production
+P06	0	0	0	96	0	qualified_synthetic_calibration
+P07	12	312	1128	0	0	accepted_production

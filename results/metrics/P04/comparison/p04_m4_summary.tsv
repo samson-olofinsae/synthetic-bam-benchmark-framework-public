@@ -1,0 +1,5 @@
+expectation_rule	distinct_metrics	comparisons	matches	mismatches	maximum_absolute_discrepancy
+unchanged	15	180	180	0	0
+baseline_minus_N	3	36	36	0	0
+baseline_plus_N	4	48	48	0	0
+TOTAL	22	264	264	0	0

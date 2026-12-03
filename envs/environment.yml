@@ -1,0 +1,12 @@
+# Proposed minimal environment, not an authenticated historical lock.
+# Installation and dependency resolution have not yet been tested.
+name: synthetic-bam
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.12.14
+  - samtools=1.22.1
+  - htslib=1.24
+  - sqlite=3.53.4

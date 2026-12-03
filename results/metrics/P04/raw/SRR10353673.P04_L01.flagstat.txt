@@ -1,0 +1,16 @@
+91404120 + 90628 in total (QC-passed reads + QC-failed reads)
+91404120 + 90628 primary
+0 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+90537118 + 90628 mapped (99.05% : 100.00%)
+90537118 + 90628 primary mapped (99.05% : 100.00%)
+91304885 + 90535 paired in sequencing
+45637457 + 45317 read1
+45667428 + 45218 read2
+89796848 + 89954 properly paired (98.35% : 99.36%)
+90203776 + 90278 with itself and mate mapped
+240670 + 257 singletons (0.26% : 0.28%)
+227274 + 160 with mate mapped to a different chr
+213815 + 136 with mate mapped to a different chr (mapQ>=5)

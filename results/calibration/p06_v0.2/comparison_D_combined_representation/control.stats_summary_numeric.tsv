@@ -1,0 +1,40 @@
+metric	value
+raw total sequences:	1
+filtered sequences:	0
+sequences:	1
+is sorted:	1
+1st fragments:	1
+last fragments:	0
+reads mapped:	1
+reads mapped and paired:	0
+reads unmapped:	0
+reads properly paired:	0
+reads paired:	0
+reads duplicated:	0
+reads MQ0:	0
+reads QC failed:	0
+non-primary alignments:	0
+supplementary alignments:	1
+total length:	20
+total first fragment length:	20
+total last fragment length:	0
+bases mapped:	20
+bases mapped (cigar):	40
+bases trimmed:	0
+bases duplicated:	0
+mismatches:	0
+error rate:	0.000000e+00
+average length:	20
+average first fragment length:	20
+average last fragment length:	0
+maximum length:	20
+maximum first fragment length:	20
+maximum last fragment length:	0
+average quality:	40.0
+insert size average:	0.0
+insert size standard deviation:	0.0
+inward oriented pairs:	0
+outward oriented pairs:	0
+pairs with other orientation:	0
+pairs on different chromosomes:	0
+percentage of properly paired reads (%):	0.0

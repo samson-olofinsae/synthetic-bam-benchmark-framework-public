@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using this metadata."
+title: "Synthetic BAM Benchmark Framework"
+type: software
+authors:
+  - given-names: "Samson Ayodeji"
+    family-names: "Olofinsae"
+license: MIT

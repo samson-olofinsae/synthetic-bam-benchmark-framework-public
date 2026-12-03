@@ -1,0 +1,40 @@
+metric	value
+raw total sequences:	99133141
+filtered sequences:	0
+sequences:	99133141
+is sorted:	1
+1st fragments:	49603088
+last fragments:	49530053
+reads mapped:	97633936
+reads mapped and paired:	97209938
+reads unmapped:	1499205
+reads properly paired:	95081120
+reads paired:	99088417
+reads duplicated:	0
+reads MQ0:	203465
+reads QC failed:	976339
+non-primary alignments:	0
+supplementary alignments:	0
+total length:	10009741280
+total first fragment length:	5008639879
+total last fragment length:	5001101401
+bases mapped:	9858352636
+bases mapped (cigar):	9858352636
+bases trimmed:	0
+bases duplicated:	0
+mismatches:	66523284
+error rate:	6.747911e-03
+average length:	101
+average first fragment length:	101
+average last fragment length:	101
+maximum length:	101
+maximum first fragment length:	101
+maximum last fragment length:	101
+average quality:	35.1
+insert size average:	176.8
+insert size standard deviation:	52.8
+inward oriented pairs:	47661537
+outward oriented pairs:	797718
+pairs with other orientation:	10999
+pairs on different chromosomes:	134715
+percentage of properly paired reads (%):	95.9

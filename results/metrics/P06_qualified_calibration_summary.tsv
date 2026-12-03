@@ -1,0 +1,5 @@
+comparison	scientific_focus	accepted_checks	scope
+A	soft_clipping	24	synthetic_calibration
+B	reference_placement	24	synthetic_calibration
+C	SA_annotation_only	24	synthetic_calibration
+D	combined_primary_supplementary_structure	24	qualified_non_factorial_calibration
