@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="930.6pt" height="656.279719pt" viewBox="0 0 930.6 656.279719" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T20:55:19.007071</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 656.279719 
+L 930.6 656.279719 
+L 930.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.8595 312.33879 
+L 450.4905 312.33879 
+Q 457.20675 312.33879 457.20675 307.935765 
+L 457.20675 88.07805 
+Q 457.20675 83.675025 450.4905 83.675025 
+L 18.8595 83.675025 
+Q 12.14325 83.675025 12.14325 88.07805 
+L 12.14325 307.935765 
+Q 12.14325 312.33879 18.8595 312.33879 
+z
+" clip-path="url(#p9d0ac062f1)" style="fill: #f9fbfc; stroke: #c6d3db; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 131.6925 149.7204 
+L 418.2525 149.7204 
+L 418.2525 138.56607 
+L 131.6925 138.56607 
+z
+" clip-path="url(#p9d0ac062f1)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 131.6925 179.0739 
+L 274.9725 179.0739 
+L 274.9725 167.91957 
+L 131.6925 167.91957 
+z
+" clip-path="url(#p9d0ac062f1)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 274.9725 179.0739 
+L 418.2525 179.0739 
+L 418.2525 167.91957 
+L 274.9725 167.91957 
+z
+" clip-path="url(#p9d0ac062f1)" style="fill: #f5e8cf; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="96.29703" transform="rotate(-0 26.47125 96.29703)">A  Soft clipping</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="26.47125" y="113.028525" transform="rotate(-0 26.47125 113.028525)">1/12 contract endpoints specified to change</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="145.02384" transform="rotate(-0 26.47125 145.02384)">Control</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="174.37734" transform="rotate(-0 26.47125 174.37734)">Treatment</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="274.9725" y="146.405923" transform="rotate(-0 274.9725 146.405923)">20M</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="203.3325" y="175.759423" transform="rotate(-0 203.3325 175.759423)">10M</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #29465b" x="346.6125" y="175.759423" transform="rotate(-0 346.6125 175.759423)">10S</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="26.47125" y="195.218325" transform="rotate(-0 26.47125 195.218325)">CIGAR-only change</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="215.765775" transform="rotate(-0 26.47125 215.765775)">Contract-defined responses</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="234.84555" transform="rotate(-0 26.47125 234.84555)">stats bases mapped cigar</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #237e75" x="438.40125" y="234.84555" transform="rotate(-0 438.40125 234.84555)">20 → 10</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 480.1095 312.33879 
+L 911.7405 312.33879 
+Q 918.45675 312.33879 918.45675 307.935765 
+L 918.45675 88.07805 
+Q 918.45675 83.675025 911.7405 83.675025 
+L 480.1095 83.675025 
+Q 473.39325 83.675025 473.39325 88.07805 
+L 473.39325 307.935765 
+Q 473.39325 312.33879 480.1095 312.33879 
+z
+" clip-path="url(#p280fbceec0)" style="fill: #f9fbfc; stroke: #c6d3db; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 592.9425 149.7204 
+L 879.5025 149.7204 
+L 879.5025 138.56607 
+L 592.9425 138.56607 
+z
+" clip-path="url(#p280fbceec0)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 592.9425 179.0739 
+L 879.5025 179.0739 
+L 879.5025 167.91957 
+L 592.9425 167.91957 
+z
+" clip-path="url(#p280fbceec0)" style="fill: #356f9f; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="96.29703" transform="rotate(-0 487.72125 96.29703)">B  Reference placement</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="487.72125" y="113.028525" transform="rotate(-0 487.72125 113.028525)">2/12 contract endpoints specified to change</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="145.02384" transform="rotate(-0 487.72125 145.02384)">Control</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="174.37734" transform="rotate(-0 487.72125 174.37734)">Treatment</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="736.2225" y="146.405923" transform="rotate(-0 736.2225 146.405923)">chrSynA : 31</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="736.2225" y="175.759423" transform="rotate(-0 736.2225 175.759423)">chrSynB : 51</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="487.72125" y="195.218325" transform="rotate(-0 487.72125 195.218325)">RNAME and POS changed; 10S10M retained</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="215.765775" transform="rotate(-0 487.72125 215.765775)">Contract-defined responses</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="234.84555" transform="rotate(-0 487.72125 234.84555)">idxstats chrSynA mapped</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #237e75" x="899.65125" y="234.84555" transform="rotate(-0 899.65125 234.84555)">1 → 0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="253.925325" transform="rotate(-0 487.72125 253.925325)">idxstats chrSynB mapped</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #237e75" x="899.65125" y="253.925325" transform="rotate(-0 899.65125 253.925325)">0 → 1</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_9">
+    <path d="M 18.8595 560.66679 
+L 450.4905 560.66679 
+Q 457.20675 560.66679 457.20675 556.263765 
+L 457.20675 336.40605 
+Q 457.20675 332.003025 450.4905 332.003025 
+L 18.8595 332.003025 
+Q 12.14325 332.003025 12.14325 336.40605 
+L 12.14325 556.263765 
+Q 12.14325 560.66679 18.8595 560.66679 
+z
+" clip-path="url(#pfe3f29eb78)" style="fill: #f9fbfc; stroke: #c6d3db; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 131.6925 398.0484 
+L 418.2525 398.0484 
+L 418.2525 386.89407 
+L 131.6925 386.89407 
+z
+" clip-path="url(#pfe3f29eb78)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 131.6925 427.4019 
+L 418.2525 427.4019 
+L 418.2525 416.24757 
+L 131.6925 416.24757 
+z
+" clip-path="url(#pfe3f29eb78)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="344.62503" transform="rotate(-0 26.47125 344.62503)">C  SA annotation</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="26.47125" y="361.356525" transform="rotate(-0 26.47125 361.356525)">0/12 contract endpoints specified to change</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="393.35184" transform="rotate(-0 26.47125 393.35184)">Control</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="422.70534" transform="rotate(-0 26.47125 422.70534)">Treatment</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="274.9725" y="394.733922" transform="rotate(-0 274.9725 394.733922)">Primary alignment</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="274.9725" y="424.087422" transform="rotate(-0 274.9725 424.087422)">Primary alignment + SA</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="26.47125" y="443.546325" transform="rotate(-0 26.47125 443.546325)">No supplementary record added</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="26.47125" y="464.093775" transform="rotate(-0 26.47125 464.093775)">Contract-defined responses</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #237e75" x="26.47125" y="487.576575" transform="rotate(-0 26.47125 487.576575)">All 12 endpoints specified as unchanged.</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_12">
+    <path d="M 480.1095 560.66679 
+L 911.7405 560.66679 
+Q 918.45675 560.66679 918.45675 556.263765 
+L 918.45675 336.40605 
+Q 918.45675 332.003025 911.7405 332.003025 
+L 480.1095 332.003025 
+Q 473.39325 332.003025 473.39325 336.40605 
+L 473.39325 556.263765 
+Q 473.39325 560.66679 480.1095 560.66679 
+z
+" clip-path="url(#p2de4be2b65)" style="fill: #f9fbfc; stroke: #c6d3db; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 592.9425 398.0484 
+L 727.2675 398.0484 
+L 727.2675 386.89407 
+L 592.9425 386.89407 
+z
+" clip-path="url(#p2de4be2b65)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 740.7 398.0484 
+L 875.025 398.0484 
+L 875.025 386.89407 
+L 740.7 386.89407 
+z
+" clip-path="url(#p2de4be2b65)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 592.9425 427.4019 
+L 727.2675 427.4019 
+L 727.2675 416.24757 
+L 592.9425 416.24757 
+z
+" clip-path="url(#p2de4be2b65)" style="fill: #237e75; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 740.7 427.4019 
+L 875.025 427.4019 
+L 875.025 416.24757 
+L 740.7 416.24757 
+z
+" clip-path="url(#p2de4be2b65)" style="fill: #356f9f; stroke: #29465b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="344.62503" transform="rotate(-0 487.72125 344.62503)">D  Combined supplementary alignment</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="487.72125" y="361.356525" transform="rotate(-0 487.72125 361.356525)">3/12 contract endpoints specified to change</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="393.35184" transform="rotate(-0 487.72125 393.35184)">Control</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="422.70534" transform="rotate(-0 487.72125 422.70534)">Treatment</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #29465b" x="660.105" y="378.968625" transform="rotate(-0 660.105 378.968625)">Primary</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #29465b" x="807.8625" y="378.968625" transform="rotate(-0 807.8625 378.968625)">Supplementary</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="660.105" y="394.637829" transform="rotate(-0 660.105 394.637829)">20M | A:21</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="807.8625" y="394.637829" transform="rotate(-0 807.8625 394.637829)">20M | A:21</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="660.105" y="423.991329" transform="rotate(-0 660.105 423.991329)">10M10S | A:21</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="807.8625" y="423.991329" transform="rotate(-0 807.8625 423.991329)">10S10M | B:51</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="487.72125" y="443.546325" transform="rotate(-0 487.72125 443.546325)">Reciprocal SA tags in treatment</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="464.093775" transform="rotate(-0 487.72125 464.093775)">Contract-defined responses</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="483.17355" transform="rotate(-0 487.72125 483.17355)">idxstats chrSynA mapped</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #237e75" x="899.65125" y="483.17355" transform="rotate(-0 899.65125 483.17355)">2 → 1</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="502.253325" transform="rotate(-0 487.72125 502.253325)">idxstats chrSynB mapped</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #237e75" x="899.65125" y="502.253325" transform="rotate(-0 899.65125 502.253325)">0 → 1</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #29465b" x="487.72125" y="521.3331" transform="rotate(-0 487.72125 521.3331)">stats bases mapped cigar</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #237e75" x="899.65125" y="521.3331" transform="rotate(-0 899.65125 521.3331)">40 → 20</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62717d" x="487.72125" y="549.218925" transform="rotate(-0 487.72125 549.218925)">Combined, non-factorial calibration</text>
+   </g>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #29465b" x="465.3" y="22.197656" transform="rotate(-0 465.3 22.197656)">P06: contract-defined synthetic calibration</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #29465b" x="465.3" y="603" transform="rotate(-0 465.3 603)">Panels B and D: teal = chrSynA; blue = chrSynB. Panel A: pale segment = soft clipping.</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #62717d" transform="translate(350.062031 620.7165)">Schematic alignment representations; not to scale.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #62717d" transform="translate(250.214766 632.16225)">Historical qualified acceptance: 96 checks. Observed values not independently recovered here.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #62717d" transform="translate(396.812109 643.608)">Full-scale production deferred.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9d0ac062f1">
+   <rect x="10.8" y="79.272" width="447.75" height="234.828"/>
+  </clipPath>
+  <clipPath id="p280fbceec0">
+   <rect x="472.05" y="79.272" width="447.75" height="234.828"/>
+  </clipPath>
+  <clipPath id="pfe3f29eb78">
+   <rect x="10.8" y="327.6" width="447.75" height="234.828"/>
+  </clipPath>
+  <clipPath id="p2de4be2b65">
+   <rect x="472.05" y="327.6" width="447.75" height="234.828"/>
+  </clipPath>
+ </defs>
+</svg>

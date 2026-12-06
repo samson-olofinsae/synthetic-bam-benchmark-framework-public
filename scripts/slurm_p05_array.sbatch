@@ -1,20 +1,23 @@
 #!/bin/bash
 #SBATCH --job-name=p05_array
-#SBATCH --partition=workshop
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=16G
 #SBATCH --time=12:00:00
 #SBATCH --array=0-10%4
-#SBATCH --output=/data/solofinsae/synthetic-bam-benchmark-framework/logs/slurm/p05_array_%A_%a.out
-#SBATCH --error=/data/solofinsae/synthetic-bam-benchmark-framework/logs/slurm/p05_array_%A_%a.err
+#SBATCH --output=/REPLACE_WITH_DATA_ROOT/logs/slurm/p05_array_%A_%a.out
+#SBATCH --error=/REPLACE_WITH_DATA_ROOT/logs/slurm/p05_array_%A_%a.err
+
+# Redacted historical reference; not qualified for execution.
+printf "%s\n" "REFERENCE_ONLY: configure and independently qualify before execution" >&2
+exit 78
 
 set -euo pipefail
 
 cd "$HOME/synthetic-bam-benchmark-framework"
 
-source "/opt/mamba/etc/profile.d/conda.sh"
+source "/REPLACE_WITH_CONDA_ROOT/etc/profile.d/conda.sh"
 conda activate synthetic-bam
 
 MANIFEST="data/truth/p05_slurm_pending_tasks.tsv"

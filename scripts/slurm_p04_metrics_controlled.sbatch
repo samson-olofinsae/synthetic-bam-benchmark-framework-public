@@ -1,20 +1,23 @@
 #!/bin/bash
 #SBATCH --job-name=p04_metrics
-#SBATCH --partition=workshop
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=16G
 #SBATCH --time=12:00:00
 
+# Redacted historical reference; not qualified for execution.
+printf "%s\n" "REFERENCE_ONLY: configure and independently qualify before execution" >&2
+exit 78
+
 set -euo pipefail
 
-cd /home/solofinsae/synthetic-bam-benchmark-framework
+cd /REPLACE_WITH_REPOSITORY_ROOT
 
-export PATH=/home/solofinsae/.conda/envs/synthetic-bam/bin:"$PATH"
+export PATH=/REPLACE_WITH_ENVIRONMENT_BIN:"$PATH"
 export PYTHONDONTWRITEBYTECODE=1
 
-PYTHON=/home/solofinsae/.conda/envs/synthetic-bam/bin/python3.12
+PYTHON=/REPLACE_WITH_ENVIRONMENT_BIN/python3.12
 MODE="${1:?Missing execution mode}"
 
 "$PYTHON" -B scripts/compare_p04_metrics.py --mode preflight

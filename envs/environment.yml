@@ -1,5 +1,5 @@
 # Proposed minimal environment, not an authenticated historical lock.
-# Installation and dependency resolution have not yet been tested.
+# Prospective Linux resolution and isolated installation qualified; see docs/REPRODUCIBILITY.md.
 name: synthetic-bam
 channels:
   - conda-forge

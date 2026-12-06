@@ -13,8 +13,7 @@ The environment observed on 2 December 2026 comprised:
 The proposed Conda specification is based on these observations.
 It is not an authenticated historical environment lock.
 
-Dependency resolution, package availability and installation
-from this specification have not been independently tested.
+Prospective Linux-64 resolution and isolated installation were qualified for both core (39 package entries) and presentation (138 package entries) environments. The resolved specifications are in envs/.
 
 ## Experimental evidence architecture
 
@@ -116,8 +115,7 @@ See PUBLICATION_PROVENANCE.md for these qualifications.
 
 ## Historical execution and distribution boundaries
 
-Historical implementation scripts retain machine-specific
-paths and scheduler assumptions. They are supplied for
+Selected historical implementation scripts are redacted reference-only derivatives with placeholders and execution guards. They are supplied for
 methodological inspection and are not asserted to be
 portable, directly executable workflows.
 
@@ -139,6 +137,4 @@ is also excluded.
 The historical repository and its Git history are
 separate from this curated distribution.
 
-No installation test, end-to-end execution test or
-complete clone-only reproducibility demonstration was
-performed during distribution construction.
+Isolated installation and runtime checks passed. Presentation reproduction from retained derived inputs yielded nine byte-identical tables and five pixel-identical PNGs. Full historical BAM-to-output and clone-only reproduction have not been established.

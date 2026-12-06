@@ -1,0 +1,14 @@
+# Prospective presentation environment.
+# Not an authenticated historical environment lock.
+# Prospective Linux resolution, installation and presentation execution qualified.
+name: synthetic-bam-presentation
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.12.13
+  - matplotlib=3.10.9
+  - numpy=2.4.6
+  - pillow=12.2.0

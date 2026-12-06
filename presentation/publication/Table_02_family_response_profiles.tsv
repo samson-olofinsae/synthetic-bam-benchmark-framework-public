@@ -1,0 +1,8 @@
+family	evaluated_metric_groups	increase	decrease	invariant	not_evaluated	observational	absolute_zero_match
+P01	15	5	0	8	20	1	1
+P02	15	5	0	10	20	0	0
+P03	15	2	0	13	20	0	0
+P04	22	4	3	15	13	0	0
+P05	25	1	1	23	10	0	0
+P07	26	1	0	25	9	0	0
+Total	118	18	4	94	92	1	1

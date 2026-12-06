@@ -1,0 +1,36 @@
+canonical_metric	tool	display_label
+flagstat_duplicates	flagstat	flagstat · duplicates
+flagstat_mapped	flagstat	flagstat · mapped
+flagstat_mapped_qc_failed	flagstat	flagstat · mapped QC-failed
+flagstat_mapped_qc_passed	flagstat	flagstat · mapped QC-passed
+flagstat_paired in sequencing	flagstat	flagstat · paired in sequencing
+flagstat_primary	flagstat	flagstat · primary
+flagstat_primary duplicates	flagstat	flagstat · primary duplicates
+flagstat_primary_mapped	flagstat	flagstat · primary mapped
+flagstat_primary_mapped_qc_failed	flagstat	flagstat · primary mapped QC-failed
+flagstat_primary_mapped_qc_passed	flagstat	flagstat · primary mapped QC-passed
+flagstat_properly paired	flagstat	flagstat · properly paired
+flagstat_read1	flagstat	flagstat · read 1
+flagstat_read2	flagstat	flagstat · read 2
+flagstat_secondary	flagstat	flagstat · secondary
+flagstat_singletons	flagstat	flagstat · singletons
+flagstat_supplementary	flagstat	flagstat · supplementary
+flagstat_total	flagstat	flagstat · total
+flagstat_total_qc_failed	flagstat	flagstat · total QC-failed
+flagstat_total_qc_passed	flagstat	flagstat · total QC-passed
+flagstat_with itself and mate mapped	flagstat	flagstat · with itself and mate mapped
+idxstats_mapped	idxstats	idxstats · mapped
+idxstats_total_alignments	idxstats	idxstats · total alignments
+idxstats_unmapped	idxstats	idxstats · unmapped
+idxstats_unplaced_unmapped	idxstats	idxstats · unplaced unmapped
+stats_mapq_255	stats	stats · MAPQ 255
+stats_mapq_29	stats	stats · MAPQ 29
+stats_mapq_30	stats	stats · MAPQ 30
+stats_non_primary_alignments	stats	stats · non-primary alignments
+stats_raw_total_sequences	stats	stats · raw total sequences
+stats_reads unmapped	stats	stats · reads unmapped
+stats_reads_MQ0	stats	stats · reads MQ0
+stats_reads_QC_failed	stats	stats · reads QC-failed
+stats_reads_duplicated	stats	stats · reads duplicated
+stats_reads_mapped	stats	stats · reads mapped
+stats_supplementary_alignments	stats	stats · supplementary alignments

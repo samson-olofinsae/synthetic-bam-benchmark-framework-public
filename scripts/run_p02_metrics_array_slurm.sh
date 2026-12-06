@@ -1,18 +1,21 @@
 #!/usr/bin/env bash
 
 #SBATCH --job-name=p02_metrics_array
-#SBATCH --partition=workshop
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=8G
 #SBATCH --time=12:00:00
 #SBATCH --array=0-10%3
-#SBATCH --output=/data/solofinsae/synthetic-bam-benchmark-framework/logs/slurm/%x.%A_%a.out
-#SBATCH --error=/data/solofinsae/synthetic-bam-benchmark-framework/logs/slurm/%x.%A_%a.err
+#SBATCH --output=/REPLACE_WITH_DATA_ROOT/logs/slurm/%x.%A_%a.out
+#SBATCH --error=/REPLACE_WITH_DATA_ROOT/logs/slurm/%x.%A_%a.err
+
+# Redacted historical reference; not qualified for execution.
+printf "%s\n" "REFERENCE_ONLY: configure and independently qualify before execution" >&2
+exit 78
 
 set -euo pipefail
 
 REPO_ROOT="${HOME}/synthetic-bam-benchmark-framework"
-DATA_ROOT="/data/solofinsae/synthetic-bam-benchmark-framework"
+DATA_ROOT="/REPLACE_WITH_DATA_ROOT"
 MANIFEST="${REPO_ROOT}/data/truth/p02_ground_truth.tsv"
 
 PILOT_SAMPLE="SRR10353673"
@@ -86,7 +89,7 @@ fi
 
 echo "array_dry_run=no"
 
-source /opt/mamba/etc/profile.d/mamba.sh
+source /REPLACE_WITH_CONDA_ROOT/etc/profile.d/mamba.sh
 mamba activate synthetic-bam
 
 echo "python=$(python --version 2>&1)"

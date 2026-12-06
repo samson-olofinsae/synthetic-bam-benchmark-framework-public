@@ -1,0 +1,9 @@
+family	production_conditions	prespecified_summary_matches	reference_tuple_matches	production_comparison_units	separate_observational_endpoints	separate_synthetic_historical_checks
+P01	12	168	0	168	12	0
+P02	12	180	0	180	0	0
+P03	12	180	0	180	0	0
+P04	12	264	0	264	0	0
+P05	12	300	0	300	0	0
+P06	0	0	0	0	0	96
+P07	12	312	1128	1440	0	0
+Total	72	1404	1128	2532	12	96

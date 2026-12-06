@@ -1,0 +1,13 @@
+sample	level_percent	target_count	unplaced_delta	reference_associated_delta	unplaced_delta_per_target	reference_associated_delta_per_target	net_unmapped_delta_per_target
+SRR10353673	0.01	24	24	-24	1	-1	0
+SRR10353673	0.1	241	241	-241	1	-1	0
+SRR10353673	1	2409	2409	-2409	1	-1	0
+SRR10353673	5	12046	12046	-12046	1	-1	0
+SRR10353687	0.01	38	38	-38	1	-1	0
+SRR10353687	0.1	384	384	-384	1	-1	0
+SRR10353687	1	3838	3838	-3838	1	-1	0
+SRR10353687	5	19191	19191	-19191	1	-1	0
+SRR10353710	0.01	34	34	-34	1	-1	0
+SRR10353710	0.1	343	343	-343	1	-1	0
+SRR10353710	1	3428	3428	-3428	1	-1	0
+SRR10353710	5	17138	17138	-17138	1	-1	0

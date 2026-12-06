@@ -1,0 +1,37 @@
+{
+  "absolute_response": {
+    "definition": "observed minus authenticated baseline",
+    "missing_baseline": "undefined, never imputed"
+  },
+  "absolute_zero_expectations": {
+    "interpretation": "Absolute expectation agreement; not automatically baseline-relative invariance"
+  },
+  "expectation_residual": {
+    "definition": "observed minus prespecified expected",
+    "observational_endpoint": "not applicable"
+  },
+  "p06": {
+    "full_scale_production": "DEFERRED",
+    "historical_calibration_checks": 96,
+    "new_numerical_readjudication": false,
+    "separate_from_production_denominator": true
+  },
+  "p07": {
+    "baseline_linkage_holds": 0,
+    "increasing_summary_groups": 1,
+    "invariant_summary_groups": 25,
+    "selected_occurrences_are_distinct_reads": false,
+    "summary_responses": 312,
+    "unplaced_unmapped_delta_per_target": 1
+  },
+  "semantic_harmonisation": {
+    "cross_utility_merging_authorised": false,
+    "final_implementation_equivalence_pending": true,
+    "label_only_merging_authorised": false
+  },
+  "target_normalised_response": {
+    "cross_endpoint_ranking_authorised": false,
+    "definition": "observed delta divided by target count",
+    "interpretation": "Endpoint-specific arithmetic response per selected or modified record occurrence"
+  }
+}

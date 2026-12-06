@@ -1,0 +1,118 @@
+{
+  "additional_qualifications": [
+    "Semantic correspondence is restricted to the adjudicated extraction definitions and tested context.",
+    "No claim of byte-identical historical parsers or universal metric equivalence is made.",
+    "Flagstat, idxstats and stats remain separate reporting namespaces.",
+    "QC-stratified flagstat endpoints remain distinct from combined QC-passed and QC-failed counts.",
+    "P01 supplementary-alignment absolute-zero expectations are not baseline-relative invariance.",
+    "Non-applicable baselines and deltas are not imputed.",
+    "The 12 observational endpoints are excluded from prespecified agreement denominators.",
+    "P06 retains qualified historical synthetic calibration closure; no new direct numerical readjudication or full-scale production is claimed.",
+    "Reference-level tuple comparisons are comparison units, not independent scalar observations.",
+    "Selected P07 occurrences across nested perturbation levels are not distinct biological reads.",
+    "Unevaluated atlas cells are not evidence of invariance, failure or absence of biological effects.",
+    "Response classifications are descriptive and are not statistical estimates of diagnostic sensitivity.",
+    "All inherited scientific qualifications and the authenticated quantitative interpretation policy remain applicable."
+  ],
+  "inherited_scope": {
+    "inherited_qualifications": [
+      "Scientific agreement is conditional on tested datasets, perturbations, metric definitions and implementations.",
+      "P01-P03 historical numerical adjudication does not constitute a new baseline BAM extraction.",
+      "P06 is synthetic calibration only; full-scale production is deferred and comparison D is non-factorial.",
+      "P07 reference-specific comparisons are tuple-level units, not independent scalar comparisons.",
+      "P07 selected-record counts across nested conditions are occurrences, not necessarily distinct reads.",
+      "Previously accepted evidence verifications are carried forward; uninterrupted historical byte-level immutability is not established.",
+      "Public dissemination is limited to the accepted software and derived aggregate evidence distribution.",
+      "Original human sequencing records, restricted record-level evidence and withheld alignment fixtures are excluded from public dissemination.",
+      "Complete clone-only reproducibility, environment installation and exhaustive confidentiality clearance have not been established.",
+      "Public repository dissemination is not a versioned GitHub Release, DOI or peer-reviewed publication.",
+      "Original repository privacy is supported by owner confirmation and anonymous non-access.",
+      "Manuscript identity and register coverage are verified; full cross-perturbation scientific and editorial adjudication remains an M6 responsibility."
+    ],
+    "native_label_equivalence_established": false,
+    "p06_new_numerical_readjudication": false,
+    "p06_qualifications": [
+      "Synthetic calibration only",
+      "B changes RNAME and POS together",
+      "C retains PG header provenance qualification",
+      "D is combined and non-factorial",
+      "D expectations are historically informed",
+      "D historical structural and regression procedures are not fully preserved as dedicated scripts",
+      "No biological chimerism inferred",
+      "No production-scale validation claimed"
+    ],
+    "p07_baseline_linkage_holds": [
+      {
+        "path": "p07/reference_expectations/v0.2/SRR10353673/expected_summary_metrics.tsv",
+        "reason": "EXACT_FROZEN_TABLE_IDENTITY_NOT_RESOLVED",
+        "sample": "SRR10353673"
+      },
+      {
+        "path": "p07/reference_expectations/v0.2/SRR10353687/expected_summary_metrics.tsv",
+        "reason": "EXACT_FROZEN_TABLE_IDENTITY_NOT_RESOLVED",
+        "sample": "SRR10353687"
+      },
+      {
+        "path": "p07/reference_expectations/v0.2/SRR10353710/expected_summary_metrics.tsv",
+        "reason": "EXACT_FROZEN_TABLE_IDENTITY_NOT_RESOLVED",
+        "sample": "SRR10353710"
+      }
+    ],
+    "reference_tuples_are_independent_scalar_tests": false,
+    "target_occurrences_are_unique_reads": false,
+    "totals": {
+      "production_comparison_units": 2532,
+      "production_conditions": 72,
+      "production_reference_tuple_matches": 1128,
+      "production_summary_matches": 1404,
+      "separate_observational_endpoints": 12,
+      "separate_synthetic_historical_checks": 96
+    }
+  },
+  "quantitative_interpretation_policy": {
+    "absolute_response": {
+      "definition": "observed minus authenticated baseline",
+      "missing_baseline": "undefined, never imputed"
+    },
+    "absolute_zero_expectations": {
+      "interpretation": "Absolute expectation agreement; not automatically baseline-relative invariance"
+    },
+    "expectation_residual": {
+      "definition": "observed minus prespecified expected",
+      "observational_endpoint": "not applicable"
+    },
+    "p06": {
+      "full_scale_production": "DEFERRED",
+      "historical_calibration_checks": 96,
+      "new_numerical_readjudication": false,
+      "separate_from_production_denominator": true
+    },
+    "p07": {
+      "baseline_linkage_holds": 0,
+      "increasing_summary_groups": 1,
+      "invariant_summary_groups": 25,
+      "selected_occurrences_are_distinct_reads": false,
+      "summary_responses": 312,
+      "unplaced_unmapped_delta_per_target": 1
+    },
+    "semantic_harmonisation": {
+      "cross_utility_merging_authorised": false,
+      "final_implementation_equivalence_pending": true,
+      "label_only_merging_authorised": false
+    },
+    "target_normalised_response": {
+      "cross_endpoint_ranking_authorised": false,
+      "definition": "observed delta divided by target count",
+      "interpretation": "Endpoint-specific arithmetic response per selected or modified record occurrence"
+    }
+  },
+  "scientific_totals": {
+    "production_comparison_units": 2532,
+    "production_conditions": 72,
+    "production_reference_tuple_matches": 1128,
+    "production_summary_matches": 1404,
+    "separate_observational_endpoints": 12,
+    "separate_synthetic_historical_checks": 96
+  },
+  "public_derivative_note": "Inherited scope records historical checkpoint status, not current holds. P07 baseline linkage subsequently resolved; prospective environments subsequently installation-qualified. Complete historical reproduction remains unestablished."
+}

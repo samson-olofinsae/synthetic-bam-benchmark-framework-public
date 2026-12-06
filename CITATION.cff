@@ -5,4 +5,12 @@ type: software
 authors:
   - given-names: "Samson Ayodeji"
     family-names: "Olofinsae"
+version: "1.0.0"
+repository-code: "https://github.com/samson-olofinsae/synthetic-bam-benchmark-framework-public"
 license: MIT
+keywords:
+  - BAM
+  - computational genomics
+  - sequencing quality control
+  - computational benchmarking
+  - reproducibility

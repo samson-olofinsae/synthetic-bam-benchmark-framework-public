@@ -1,0 +1,6 @@
+{
+  "Supplementary_Table_S1": "Sixteen adjudicated endpoint-specific semantic correspondences, including one qualified correspondence. These support bounded presentation harmonisation only.",
+  "Supplementary_Table_S2": "Complete harmonised production response atlas containing 35 metric identities and six production perturbation families.",
+  "Table_01": "Experimental evidence and expectation agreement. Production comparison units combine summary comparisons and reference-specific tuples descriptively; they are not independent biological replicates. P06 is synthetic calibration only. Its 96 historical qualified checks and the 12 P01 observational endpoints are excluded from production denominators. Zero production conditions for P06 denotes deferred production, not failed experiments.",
+  "Table_02": "Perturbation-specific response profiles. Counts describe family–metric groups, not individual condition-level comparisons. Unevaluated cells are not invariant cells. Absolute-zero agreement and observational responses retain distinct classifications. Unequal evaluation coverage precludes cross-family sensitivity ranking. P06 is excluded from this production atlas."
+}

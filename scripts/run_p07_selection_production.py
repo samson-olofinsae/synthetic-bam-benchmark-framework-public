@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """P07 production target selection; P07-SC-01 original-order policy."""
 
+# Redacted historical reference; not an executable production workflow.
+raise RuntimeError("REFERENCE_ONLY: configure and independently qualify before execution")
+
 import argparse
 import csv
 import hashlib
@@ -23,7 +26,7 @@ from run_p07_inventory_production import source_identity
 PRODUCTION_EXECUTION_AUTHORISED = False
 
 ROOT = Path(
-    "/data/solofinsae/synthetic-bam-benchmark-framework"
+    "/REPLACE_WITH_DATA_ROOT"
 )
 
 SAMPLES = (

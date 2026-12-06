@@ -5,6 +5,9 @@ Validates original versus transformed SAM streams against a
 target manifest. Does not import or execute the generator.
 """
 
+# Redacted historical reference; not an executable production workflow.
+raise RuntimeError("REFERENCE_ONLY: configure and independently qualify before execution")
+
 import argparse
 import csv
 import hashlib
@@ -19,7 +22,7 @@ COLUMNS = (
 )
 
 PRODUCTION_ROOT = Path(
-    "/data/solofinsae/synthetic-bam-benchmark-framework"
+    "/REPLACE_WITH_DATA_ROOT"
 )
 
 

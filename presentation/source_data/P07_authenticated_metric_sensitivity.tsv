@@ -1,0 +1,27 @@
+family	tool	metric	native_key	conditions	classification	increase_conditions	decrease_conditions	invariant_conditions	minimum_observed_delta	maximum_observed_delta	minimum_delta_per_target	maximum_delta_per_target
+P07	flagstat	duplicates	flagstat_duplicates	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	in total	flagstat_in total	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	mapped	flagstat_mapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	paired in sequencing	flagstat_paired in sequencing	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	primary	flagstat_primary	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	primary duplicates	flagstat_primary duplicates	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	primary mapped	flagstat_primary mapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	properly paired	flagstat_properly paired	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	read1	flagstat_read1	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	read2	flagstat_read2	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	secondary	flagstat_secondary	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	singletons	flagstat_singletons	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	supplementary	flagstat_supplementary	12	INVARIANT	0	0	12	0	0	0	0
+P07	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	idxstats	total_alignments	idxstats_total_alignments	12	INVARIANT	0	0	12	0	0	0	0
+P07	idxstats	total_mapped	idxstats_total_mapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	idxstats	total_unmapped	idxstats_total_unmapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	12	INCREASE	12	0	0	24	19191	1	1
+P07	stats	non-primary alignments	stats_non-primary alignments	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	raw total sequences	stats_raw total sequences	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	reads MQ0	stats_reads MQ0	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	reads QC failed	stats_reads QC failed	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	reads duplicated	stats_reads duplicated	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	reads mapped	stats_reads mapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	reads unmapped	stats_reads unmapped	12	INVARIANT	0	0	12	0	0	0	0
+P07	stats	supplementary alignments	stats_supplementary alignments	12	INVARIANT	0	0	12	0	0	0	0

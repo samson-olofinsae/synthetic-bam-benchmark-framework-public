@@ -143,3 +143,7 @@ present in this distribution.
 The public distribution has an independent Git history.
 The original private research repository and its
 historical commits are preserved separately.
+
+## Public adaptations
+
+Selected historical scripts are redacted, execution-disabled reference derivatives. Historical fingerprints above refer to the original evidence, not these derivatives. P07 aggregate summaries omit scheduler task and internal acceptance labels; scientific values are retained. The original records remain privately preserved.

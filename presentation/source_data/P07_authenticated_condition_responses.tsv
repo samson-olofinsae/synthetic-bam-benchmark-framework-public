@@ -1,0 +1,313 @@
+family	sample	level	level_percent	tool	metric	native_key	target_count	baseline	expected	observed	expected_delta	observed_delta	residual	observed_delta_per_target	rule	classification	baseline_identity	comparison_status
+P07	SRR10353673	1	0.01%	flagstat	duplicates	flagstat_duplicates	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	in total	flagstat_in total	24	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	mapped	flagstat_mapped	24	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	paired in sequencing	flagstat_paired in sequencing	24	91395420	91395420	91395420	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	primary	flagstat_primary	24	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	primary duplicates	flagstat_primary duplicates	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	primary mapped	flagstat_primary mapped	24	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	properly paired	flagstat_properly paired	24	89886802	89886802	89886802	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	read1	flagstat_read1	24	45682774	45682774	45682774	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	read2	flagstat_read2	24	45712646	45712646	45712646	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	secondary	flagstat_secondary	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	singletons	flagstat_singletons	24	240927	240927	240927	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	supplementary	flagstat_supplementary	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	24	90294054	90294054	90294054	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	idxstats	total_alignments	idxstats_total_alignments	24	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	idxstats	total_mapped	idxstats_total_mapped	24	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	idxstats	total_unmapped	idxstats_total_unmapped	24	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	24	508975	508999	508999	24	24	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	non-primary alignments	stats_non-primary alignments	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	raw total sequences	stats_raw total sequences	24	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	reads MQ0	stats_reads MQ0	24	146570	146570	146570	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	reads QC failed	stats_reads QC failed	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	reads duplicated	stats_reads duplicated	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	reads mapped	stats_reads mapped	24	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	reads unmapped	stats_reads unmapped	24	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	1	0.01%	stats	supplementary alignments	stats_supplementary alignments	24	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	duplicates	flagstat_duplicates	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	in total	flagstat_in total	241	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	mapped	flagstat_mapped	241	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	paired in sequencing	flagstat_paired in sequencing	241	91395420	91395420	91395420	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	primary	flagstat_primary	241	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	primary duplicates	flagstat_primary duplicates	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	primary mapped	flagstat_primary mapped	241	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	properly paired	flagstat_properly paired	241	89886802	89886802	89886802	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	read1	flagstat_read1	241	45682774	45682774	45682774	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	read2	flagstat_read2	241	45712646	45712646	45712646	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	secondary	flagstat_secondary	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	singletons	flagstat_singletons	241	240927	240927	240927	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	supplementary	flagstat_supplementary	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	241	90294054	90294054	90294054	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	idxstats	total_alignments	idxstats_total_alignments	241	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	idxstats	total_mapped	idxstats_total_mapped	241	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	idxstats	total_unmapped	idxstats_total_unmapped	241	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	241	508975	509216	509216	241	241	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	non-primary alignments	stats_non-primary alignments	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	raw total sequences	stats_raw total sequences	241	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	reads MQ0	stats_reads MQ0	241	146570	146570	146570	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	reads QC failed	stats_reads QC failed	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	reads duplicated	stats_reads duplicated	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	reads mapped	stats_reads mapped	241	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	reads unmapped	stats_reads unmapped	241	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	2	0.1%	stats	supplementary alignments	stats_supplementary alignments	241	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	duplicates	flagstat_duplicates	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	in total	flagstat_in total	2409	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	mapped	flagstat_mapped	2409	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	paired in sequencing	flagstat_paired in sequencing	2409	91395420	91395420	91395420	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	primary	flagstat_primary	2409	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	primary duplicates	flagstat_primary duplicates	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	primary mapped	flagstat_primary mapped	2409	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	properly paired	flagstat_properly paired	2409	89886802	89886802	89886802	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	read1	flagstat_read1	2409	45682774	45682774	45682774	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	read2	flagstat_read2	2409	45712646	45712646	45712646	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	secondary	flagstat_secondary	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	singletons	flagstat_singletons	2409	240927	240927	240927	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	supplementary	flagstat_supplementary	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	2409	90294054	90294054	90294054	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	idxstats	total_alignments	idxstats_total_alignments	2409	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	idxstats	total_mapped	idxstats_total_mapped	2409	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	idxstats	total_unmapped	idxstats_total_unmapped	2409	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	2409	508975	511384	511384	2409	2409	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	non-primary alignments	stats_non-primary alignments	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	raw total sequences	stats_raw total sequences	2409	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	reads MQ0	stats_reads MQ0	2409	146570	146570	146570	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	reads QC failed	stats_reads QC failed	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	reads duplicated	stats_reads duplicated	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	reads mapped	stats_reads mapped	2409	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	reads unmapped	stats_reads unmapped	2409	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	3	1%	stats	supplementary alignments	stats_supplementary alignments	2409	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	duplicates	flagstat_duplicates	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	in total	flagstat_in total	12046	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	mapped	flagstat_mapped	12046	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	paired in sequencing	flagstat_paired in sequencing	12046	91395420	91395420	91395420	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	primary	flagstat_primary	12046	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	primary duplicates	flagstat_primary duplicates	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	primary mapped	flagstat_primary mapped	12046	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	properly paired	flagstat_properly paired	12046	89886802	89886802	89886802	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	read1	flagstat_read1	12046	45682774	45682774	45682774	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	read2	flagstat_read2	12046	45712646	45712646	45712646	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	secondary	flagstat_secondary	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	singletons	flagstat_singletons	12046	240927	240927	240927	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	supplementary	flagstat_supplementary	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	12046	90294054	90294054	90294054	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	idxstats	total_alignments	idxstats_total_alignments	12046	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	idxstats	total_mapped	idxstats_total_mapped	12046	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	idxstats	total_unmapped	idxstats_total_unmapped	12046	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	12046	508975	521021	521021	12046	12046	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	non-primary alignments	stats_non-primary alignments	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	raw total sequences	stats_raw total sequences	12046	91494748	91494748	91494748	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	reads MQ0	stats_reads MQ0	12046	146570	146570	146570	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	reads QC failed	stats_reads QC failed	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	reads duplicated	stats_reads duplicated	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	reads mapped	stats_reads mapped	12046	90627746	90627746	90627746	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	reads unmapped	stats_reads unmapped	12046	867002	867002	867002	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353673	4	5%	stats	supplementary alignments	stats_supplementary alignments	12046	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	duplicates	flagstat_duplicates	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	in total	flagstat_in total	38	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	mapped	flagstat_mapped	38	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	paired in sequencing	flagstat_paired in sequencing	38	99088417	99088417	99088417	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	primary	flagstat_primary	38	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	primary duplicates	flagstat_primary duplicates	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	primary mapped	flagstat_primary mapped	38	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	properly paired	flagstat_properly paired	38	95081120	95081120	95081120	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	read1	flagstat_read1	38	49558364	49558364	49558364	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	read2	flagstat_read2	38	49530053	49530053	49530053	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	secondary	flagstat_secondary	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	singletons	flagstat_singletons	38	383813	383813	383813	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	supplementary	flagstat_supplementary	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	38	97209938	97209938	97209938	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	idxstats	total_alignments	idxstats_total_alignments	38	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	idxstats	total_mapped	idxstats_total_mapped	38	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	idxstats	total_unmapped	idxstats_total_unmapped	38	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	38	905363	905401	905401	38	38	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	non-primary alignments	stats_non-primary alignments	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	raw total sequences	stats_raw total sequences	38	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	reads MQ0	stats_reads MQ0	38	203465	203465	203465	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	reads QC failed	stats_reads QC failed	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	reads duplicated	stats_reads duplicated	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	reads mapped	stats_reads mapped	38	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	reads unmapped	stats_reads unmapped	38	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	1	0.01%	stats	supplementary alignments	stats_supplementary alignments	38	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	duplicates	flagstat_duplicates	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	in total	flagstat_in total	384	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	mapped	flagstat_mapped	384	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	paired in sequencing	flagstat_paired in sequencing	384	99088417	99088417	99088417	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	primary	flagstat_primary	384	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	primary duplicates	flagstat_primary duplicates	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	primary mapped	flagstat_primary mapped	384	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	properly paired	flagstat_properly paired	384	95081120	95081120	95081120	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	read1	flagstat_read1	384	49558364	49558364	49558364	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	read2	flagstat_read2	384	49530053	49530053	49530053	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	secondary	flagstat_secondary	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	singletons	flagstat_singletons	384	383813	383813	383813	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	supplementary	flagstat_supplementary	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	384	97209938	97209938	97209938	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	idxstats	total_alignments	idxstats_total_alignments	384	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	idxstats	total_mapped	idxstats_total_mapped	384	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	idxstats	total_unmapped	idxstats_total_unmapped	384	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	384	905363	905747	905747	384	384	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	non-primary alignments	stats_non-primary alignments	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	raw total sequences	stats_raw total sequences	384	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	reads MQ0	stats_reads MQ0	384	203465	203465	203465	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	reads QC failed	stats_reads QC failed	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	reads duplicated	stats_reads duplicated	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	reads mapped	stats_reads mapped	384	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	reads unmapped	stats_reads unmapped	384	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	2	0.1%	stats	supplementary alignments	stats_supplementary alignments	384	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	duplicates	flagstat_duplicates	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	in total	flagstat_in total	3838	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	mapped	flagstat_mapped	3838	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	paired in sequencing	flagstat_paired in sequencing	3838	99088417	99088417	99088417	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	primary	flagstat_primary	3838	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	primary duplicates	flagstat_primary duplicates	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	primary mapped	flagstat_primary mapped	3838	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	properly paired	flagstat_properly paired	3838	95081120	95081120	95081120	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	read1	flagstat_read1	3838	49558364	49558364	49558364	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	read2	flagstat_read2	3838	49530053	49530053	49530053	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	secondary	flagstat_secondary	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	singletons	flagstat_singletons	3838	383813	383813	383813	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	supplementary	flagstat_supplementary	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	3838	97209938	97209938	97209938	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	idxstats	total_alignments	idxstats_total_alignments	3838	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	idxstats	total_mapped	idxstats_total_mapped	3838	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	idxstats	total_unmapped	idxstats_total_unmapped	3838	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	3838	905363	909201	909201	3838	3838	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	non-primary alignments	stats_non-primary alignments	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	raw total sequences	stats_raw total sequences	3838	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	reads MQ0	stats_reads MQ0	3838	203465	203465	203465	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	reads QC failed	stats_reads QC failed	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	reads duplicated	stats_reads duplicated	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	reads mapped	stats_reads mapped	3838	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	reads unmapped	stats_reads unmapped	3838	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	3	1%	stats	supplementary alignments	stats_supplementary alignments	3838	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	duplicates	flagstat_duplicates	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	in total	flagstat_in total	19191	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	mapped	flagstat_mapped	19191	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	paired in sequencing	flagstat_paired in sequencing	19191	99088417	99088417	99088417	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	primary	flagstat_primary	19191	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	primary duplicates	flagstat_primary duplicates	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	primary mapped	flagstat_primary mapped	19191	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	properly paired	flagstat_properly paired	19191	95081120	95081120	95081120	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	read1	flagstat_read1	19191	49558364	49558364	49558364	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	read2	flagstat_read2	19191	49530053	49530053	49530053	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	secondary	flagstat_secondary	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	singletons	flagstat_singletons	19191	383813	383813	383813	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	supplementary	flagstat_supplementary	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	19191	97209938	97209938	97209938	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	idxstats	total_alignments	idxstats_total_alignments	19191	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	idxstats	total_mapped	idxstats_total_mapped	19191	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	idxstats	total_unmapped	idxstats_total_unmapped	19191	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	19191	905363	924554	924554	19191	19191	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	non-primary alignments	stats_non-primary alignments	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	raw total sequences	stats_raw total sequences	19191	99133141	99133141	99133141	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	reads MQ0	stats_reads MQ0	19191	203465	203465	203465	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	reads QC failed	stats_reads QC failed	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	reads duplicated	stats_reads duplicated	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	reads mapped	stats_reads mapped	19191	97633936	97633936	97633936	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	reads unmapped	stats_reads unmapped	19191	1499205	1499205	1499205	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353687	4	5%	stats	supplementary alignments	stats_supplementary alignments	19191	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	duplicates	flagstat_duplicates	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	in total	flagstat_in total	34	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	mapped	flagstat_mapped	34	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	paired in sequencing	flagstat_paired in sequencing	34	91668428	91668428	91668428	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	primary	flagstat_primary	34	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	primary duplicates	flagstat_primary duplicates	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	primary mapped	flagstat_primary mapped	34	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	properly paired	flagstat_properly paired	34	87911290	87911290	87911290	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	read1	flagstat_read1	34	45846460	45846460	45846460	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	read2	flagstat_read2	34	45821968	45821968	45821968	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	secondary	flagstat_secondary	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	singletons	flagstat_singletons	34	342761	342761	342761	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	supplementary	flagstat_supplementary	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	34	90167434	90167434	90167434	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	idxstats	total_alignments	idxstats_total_alignments	34	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	idxstats	total_mapped	idxstats_total_mapped	34	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	idxstats	total_unmapped	idxstats_total_unmapped	34	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	34	639679	639713	639713	34	34	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	non-primary alignments	stats_non-primary alignments	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	raw total sequences	stats_raw total sequences	34	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	reads MQ0	stats_reads MQ0	34	193407	193407	193407	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	reads QC failed	stats_reads QC failed	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	reads duplicated	stats_reads duplicated	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	reads mapped	stats_reads mapped	34	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	reads unmapped	stats_reads unmapped	34	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	1	0.01%	stats	supplementary alignments	stats_supplementary alignments	34	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	duplicates	flagstat_duplicates	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	in total	flagstat_in total	343	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	mapped	flagstat_mapped	343	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	paired in sequencing	flagstat_paired in sequencing	343	91668428	91668428	91668428	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	primary	flagstat_primary	343	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	primary duplicates	flagstat_primary duplicates	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	primary mapped	flagstat_primary mapped	343	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	properly paired	flagstat_properly paired	343	87911290	87911290	87911290	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	read1	flagstat_read1	343	45846460	45846460	45846460	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	read2	flagstat_read2	343	45821968	45821968	45821968	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	secondary	flagstat_secondary	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	singletons	flagstat_singletons	343	342761	342761	342761	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	supplementary	flagstat_supplementary	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	343	90167434	90167434	90167434	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	idxstats	total_alignments	idxstats_total_alignments	343	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	idxstats	total_mapped	idxstats_total_mapped	343	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	idxstats	total_unmapped	idxstats_total_unmapped	343	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	343	639679	640022	640022	343	343	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	non-primary alignments	stats_non-primary alignments	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	raw total sequences	stats_raw total sequences	343	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	reads MQ0	stats_reads MQ0	343	193407	193407	193407	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	reads QC failed	stats_reads QC failed	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	reads duplicated	stats_reads duplicated	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	reads mapped	stats_reads mapped	343	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	reads unmapped	stats_reads unmapped	343	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	2	0.1%	stats	supplementary alignments	stats_supplementary alignments	343	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	duplicates	flagstat_duplicates	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	in total	flagstat_in total	3428	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	mapped	flagstat_mapped	3428	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	paired in sequencing	flagstat_paired in sequencing	3428	91668428	91668428	91668428	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	primary	flagstat_primary	3428	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	primary duplicates	flagstat_primary duplicates	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	primary mapped	flagstat_primary mapped	3428	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	properly paired	flagstat_properly paired	3428	87911290	87911290	87911290	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	read1	flagstat_read1	3428	45846460	45846460	45846460	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	read2	flagstat_read2	3428	45821968	45821968	45821968	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	secondary	flagstat_secondary	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	singletons	flagstat_singletons	3428	342761	342761	342761	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	supplementary	flagstat_supplementary	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	3428	90167434	90167434	90167434	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	idxstats	total_alignments	idxstats_total_alignments	3428	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	idxstats	total_mapped	idxstats_total_mapped	3428	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	idxstats	total_unmapped	idxstats_total_unmapped	3428	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	3428	639679	643107	643107	3428	3428	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	non-primary alignments	stats_non-primary alignments	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	raw total sequences	stats_raw total sequences	3428	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	reads MQ0	stats_reads MQ0	3428	193407	193407	193407	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	reads QC failed	stats_reads QC failed	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	reads duplicated	stats_reads duplicated	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	reads mapped	stats_reads mapped	3428	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	reads unmapped	stats_reads unmapped	3428	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	3	1%	stats	supplementary alignments	stats_supplementary alignments	3428	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	duplicates	flagstat_duplicates	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	in total	flagstat_in total	17138	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	mapped	flagstat_mapped	17138	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	paired in sequencing	flagstat_paired in sequencing	17138	91668428	91668428	91668428	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	primary	flagstat_primary	17138	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	primary duplicates	flagstat_primary duplicates	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	primary mapped	flagstat_primary mapped	17138	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	properly paired	flagstat_properly paired	17138	87911290	87911290	87911290	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	read1	flagstat_read1	17138	45846460	45846460	45846460	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	read2	flagstat_read2	17138	45821968	45821968	45821968	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	secondary	flagstat_secondary	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	singletons	flagstat_singletons	17138	342761	342761	342761	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	supplementary	flagstat_supplementary	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	flagstat	with itself and mate mapped	flagstat_with itself and mate mapped	17138	90167434	90167434	90167434	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	idxstats	total_alignments	idxstats_total_alignments	17138	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	idxstats	total_mapped	idxstats_total_mapped	17138	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	idxstats	total_unmapped	idxstats_total_unmapped	17138	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	idxstats	unplaced_unmapped	idxstats_unplaced_unmapped	17138	639679	656817	656817	17138	17138	0	1	baseline_plus_N	INCREASE	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	non-primary alignments	stats_non-primary alignments	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	raw total sequences	stats_raw total sequences	17138	91710080	91710080	91710080	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	reads MQ0	stats_reads MQ0	17138	193407	193407	193407	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	reads QC failed	stats_reads QC failed	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	reads duplicated	stats_reads duplicated	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	reads mapped	stats_reads mapped	17138	90548248	90548248	90548248	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	reads unmapped	stats_reads unmapped	17138	1161832	1161832	1161832	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
+P07	SRR10353710	4	5%	stats	supplementary alignments	stats_supplementary alignments	17138	0	0	0	0	0	0	0	unchanged	INVARIANT	REGISTERED_FROZEN	MATCH
